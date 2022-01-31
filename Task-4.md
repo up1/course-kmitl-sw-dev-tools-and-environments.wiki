@@ -11,6 +11,7 @@
 * Coding with Team
   * Commit message format
   * Collaboration with Branch strategy
+  * Pull Requests
 
 ## Structure of Task
 * ไม่เกินครึ่งวัน
