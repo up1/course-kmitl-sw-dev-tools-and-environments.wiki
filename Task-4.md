@@ -9,6 +9,8 @@
 * Deployment on target server
 * Demo and Review :: First flow + Acceptance tests
 * Coding with Team
+  * Commit message format
+  * Collaboration with Branch strategy
 
 ## Structure of Task
 * ไม่เกินครึ่งวัน
