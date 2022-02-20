@@ -14,6 +14,10 @@
    * Frontend
    * Backend
 
+* Result
+  * Test result
+  * Code/test coverage
+
 ## การตรวจ code จะทำที่ branch main เท่านั้น
 
 เขียนอธิบายขั้นตอนการ run ใน Wiki ของ task 5 ด้วย โดยแยกตามชนิดหรือกลุ่มของการ test
