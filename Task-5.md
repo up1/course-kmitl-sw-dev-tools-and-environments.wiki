@@ -2,6 +2,8 @@
 * Project structure
   * Front and Back
   * Responsibility
+  * Instruction WIKI
+
 
 * Testing strategies
   * [x] Unit test
