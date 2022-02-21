@@ -38,6 +38,10 @@
 ```
 $git clone <target git repository> demo
 $cd demo
-$nom run test
+$npm run unit-test
+
+$npm run component-test
+
+$npm run e2e-test
 ```
 
