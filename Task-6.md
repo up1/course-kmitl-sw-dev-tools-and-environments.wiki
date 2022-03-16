@@ -7,6 +7,9 @@
   * Frontend (naming = team-`number`-frontend)
   * Backend (naming = team-`number`-backend)
 
+* ข้อมูลของ stat จาก wiki และ code
+  * ยังมีบางคนในบางกลุ่มที่ยังไม่เขียน code ต้องเขียนด้วย !!
+
 
 * Example pipeline process
   1. Pull code from branch xxx
