@@ -3,6 +3,7 @@
   * Frontend (naming = team-`number`-frontend)
   * Backend (naming = team-`number`-backend)
   * แก้ไขให้ job ผ่านทั้งหมด และแก้ไข comment ต่าง ๆ จาก task ให้ครบ
+  * Versioning services ??
   * เพิ่มขั้นตอนต่าง ๆ เหล่านี้ใน job
     * Build / deploy  ใช้ docker-compose
     * Add tag ในทุก ๆ ของการ deploy
