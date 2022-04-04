@@ -22,6 +22,8 @@
 
 * ข้อมูลของ stat จาก wiki และ code
 
+## Optional
+
 * เพิ่ม feature ใหม่เข้ามาอีก 1 feature
 
   
