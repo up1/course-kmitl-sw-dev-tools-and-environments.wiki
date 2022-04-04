@@ -4,6 +4,7 @@
   * Backend (naming = team-`number`-backend)
   * แก้ไขให้ job ผ่านทั้งหมด และแก้ไข comment ต่าง ๆ จาก task ให้ครบ
   * เพิ่มขั้นตอนต่าง ๆ เหล่านี้ใน job
+    * Build / deploy  ใช้ docker-compose
     * Add tag ในทุก ๆ ของการ deploy
       * กำหนดการใช้งาน versioning ของ tag และ docker image ด้วยว่าเป็นแบบใด รวมทั้งการ implement ที่จะทำงานใน Jenkins pipeline
       * อธิบายข้อดีและข้อเสียของการจัดการ verioning ที่เลือกใช้ และจะปรับปรุงข้อไม่ดีอย่างไรบ้าง
